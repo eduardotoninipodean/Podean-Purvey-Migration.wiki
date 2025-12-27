@@ -17,8 +17,13 @@ It should include data from **SB, SP, and SD**.
 - `AD_SB_A_ASIN` — to be verified
 - `AD_SB_P_ASIN` — to be verified
 
+**`Purvey Data` column**: Represents the columns from Purvey’s `vendor_ads_report` table.  
+**`Podean Data` column**: Represents the tables and columns where the data can be found, e.g. `<table_name>.<column_name>`.  
+**`OBS` column**: Comments, questions, or similar notes.  
+**`Validated` column**: Indicates whether the mapping has been validated and confirmed to be correct.
 
-| Purvey Table | Podean table | Obs | Validated |
+
+| Purvey Data | Podean Data | Obs | Validated |
 |------------|--------------|-----|-----------|
 | marketplace_id | RETAIL_MASTER.MARKETPLACE | | |
 | report_time | | What is it? | |
@@ -126,6 +131,8 @@ It should include data from **SB, SP, and SD**.
 | sales_other_sku_7d | AD_SP_P_ASIN.SALESOTHERSKU7D | | |
 | units_sold_other_sku_7d | AD_SP_P_ASIN.UNITSSOLDOTHERSKU7D | | |
 | tactic | dont have | | |
+
+
 
 
 ### sum_ads_report
