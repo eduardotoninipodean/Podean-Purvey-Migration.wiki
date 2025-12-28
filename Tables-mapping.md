@@ -25,53 +25,53 @@ It should include data from **SB, SP, and SD**.
 
 | Purvey Data | Podean Data | Obs | Validated |
 |------------|--------------|-----|-----------|
-| marketplace_id | RETAIL_MASTER.MARKETPLACE | | |
+| marketplace_id | RETAIL_MASTER.MARKETPLACE | | Yes |
 | report_time | | What is it? | |
 | ad_group_id | Dont Have | Do we really need it? | |
 | ad_group_name | Dont Have | Do we really need it? | |
-| campaign_id | AD_CAMPAIGN_DATA.CAMPAIGNID | | |
-| campaign_name | AD_CAMPAIGN_DATA.CAMPAIGNNAME | | |
-| report_type | AD_CAMPAIGN_DATA.CAMPAIGNTYPE | Need translate to sp,sb or sd | |
-| profile_id | AD_CAMPAIGN_DATA.PROFILE_ID | | |
-| cost | AD_SP_A_ASIN.COST | | |
-| clicks | AD_SP_A_ASIN.CLICKS | | |
+| campaign_id | AD_CAMPAIGN_DATA.CAMPAIGNID | | Yes |
+| campaign_name | AD_CAMPAIGN_DATA.CAMPAIGNNAME | | Yes |
+| report_type | AD_CAMPAIGN_DATA.CAMPAIGNTYPE | Need translate to sp,sb or sd | Yes |
+| profile_id | AD_CAMPAIGN_DATA.PROFILE_ID | | Yes |
+| cost | AD_SP_A_ASIN.COST | | Yes |
+| clicks | AD_SP_A_ASIN.CLICKS | | Yes |
 | currency | dont have | ex: USD, BRL -- Maybe we can get the coin as the conutry?? | |
-| asin | AD_SP_A_ASIN.ADVERTISEDASIN | Not sure | |
-| sku | AD_SP_A_ASIN.ADVERTISEDSKU | Not sure | |
+| asin | AD_SP_A_ASIN.ADVERTISEDASIN | Not sure | Yes |
+| sku | AD_SP_A_ASIN.ADVERTISEDSKU | Not sure | Yes |
 | report_date | | What does this date represent? Is it the report creation date or the data date? | |
-| attributedsales14d | AD_SP_A_ASIN.SALES14D | | |
-| attributedsales7d | AD_SP_A_ASIN.SALES7D | | |
-| attributedsales1d | AD_SP_A_ASIN.SALES1D | | |
-| attributedsales30d | AD_SP_A_ASIN.SALES30D | | |
-| attributedconversions14d | AD_SP_A_ASIN.PURCHASES14D | not sure | |
-| attributedconversions7d | AD_SP_A_ASIN.PURCHASES7D | | |
-| attributedconversions1d | AD_SP_A_ASIN.PURCHASES1D | | |
-| attributedconversions30d | AD_SP_A_ASIN.PURCHASES30D | | |
+| attributedsales14d | AD_SP_A_ASIN.SALES14D | | Yes |
+| attributedsales7d | AD_SP_A_ASIN.SALES7D | | Yes |
+| attributedsales1d | AD_SP_A_ASIN.SALES1D | | Yes |
+| attributedsales30d | AD_SP_A_ASIN.SALES30D | | Yes |
+| attributedconversions14d | AD_SP_A_ASIN.PURCHASES14D | | Yes |
+| attributedconversions7d | AD_SP_A_ASIN.PURCHASES7D | | Yes |
+| attributedconversions1d | AD_SP_A_ASIN.PURCHASES1D | | Yes |
+| attributedconversions30d | AD_SP_A_ASIN.PURCHASES30D | | Yes |
 | ads_date | | What does this date represent? | |
-| impressions | AD_SP_A_ASIN.IMPRESSIONS | | |
+| impressions | AD_SP_A_ASIN.IMPRESSIONS | | Yes |
 | connection_id | | dont know waht it is, is something relatedt to purvey i think | |
 | ad_id | dont have | | |
-| attributedconversions1dsamesku | AD_SP_A_ASIN.PURCHASESSAMESKU1D | | |
-| attributedconversions7dsamesku | AD_SP_A_ASIN.PURCHASESSAMESKU7D | | |
-| attributedconversions14dsamesku | AD_SP_A_ASIN.PURCHASESSAMESKU14D | | |
-| attributedconversions30dsamesku | AD_SP_A_ASIN.PURCHASESSAMESKU30D | | |
+| attributedconversions1dsamesku | AD_SP_A_ASIN.PURCHASESSAMESKU1D | | Yes |
+| attributedconversions7dsamesku | AD_SP_A_ASIN.PURCHASESSAMESKU7D | | Yes |
+| attributedconversions14dsamesku | AD_SP_A_ASIN.PURCHASESSAMESKU14D | | Yes |
+| attributedconversions30dsamesku | AD_SP_A_ASIN.PURCHASESSAMESKU30D | | Yes |
 | attributed_kindle_edition_normalized_pages_read_14d | dont have | | |
 | attributed_kindle_edition_normalized_pages_royalties_14d | dont have | | |
-| attributedsales1dsamesku | AD_SP_A_ASIN.ATTRIBUTEDSALESSAMESKU1D | | |
-| attributedsales7dsamesku | AD_SP_A_ASIN.ATTRIBUTEDSALESSAMESKU7D | | |
-| attributedsales14dsamesku | AD_SP_A_ASIN.ATTRIBUTEDSALESSAMESKU14D | | |
-| attributedsales30dsamesku | AD_SP_A_ASIN.ATTRIBUTEDSALESSAMESKU30D | | |
+| attributedsales1dsamesku | AD_SP_A_ASIN.ATTRIBUTEDSALESSAMESKU1D | | Yes |
+| attributedsales7dsamesku | AD_SP_A_ASIN.ATTRIBUTEDSALESSAMESKU7D | | Yes |
+| attributedsales14dsamesku | AD_SP_A_ASIN.ATTRIBUTEDSALESSAMESKU14D | | Yes |
+| attributedsales30dsamesku | AD_SP_A_ASIN.ATTRIBUTEDSALESSAMESKU30D | | Yes |
 | attributed_units_ordered_1d | dont know | | |
-| attributed_units_ordered_1d_same_sku | AD_SP_A_ASIN.UNITSSOLDSAMESKU1D | | |
+| attributed_units_ordered_1d_same_sku | AD_SP_A_ASIN.UNITSSOLDSAMESKU1D | | Yes |
 | attributed_units_ordered_7d | dont know | | |
-| attributed_units_ordered_7d_same_sku | AD_SP_A_ASIN.UNITSSOLDSAMESKU7D | | |
+| attributed_units_ordered_7d_same_sku | AD_SP_A_ASIN.UNITSSOLDSAMESKU7D | | Yes |
 | attributed_units_ordered_14d | dont know | | |
-| attributed_units_ordered_14d_same_sku | AD_SP_A_ASIN.UNITSSOLDSAMESKU14D | | |
+| attributed_units_ordered_14d_same_sku | AD_SP_A_ASIN.UNITSSOLDSAMESKU14D | | Yes |
 | attributed_units_ordered_30d | dont know | | |
-| attributed_units_ordered_30d_same_sku | AD_SP_A_ASIN.UNITSSOLDSAMESKU30D | | |
-| campaign_budget | AD_CAMPAIGN_DATA.CAMPAIGNBUDGET | | |
-| campaign_budget_type | AD_CAMPAIGN_DATA.BUDGETTYPE | need translate to their way, ex: DAILY -> DAILY_BUDGET | |
-| campaign_status | AD_CAMPAIGN_DATA.CAMPAIGNSTATUS | | |
+| attributed_units_ordered_30d_same_sku | AD_SP_A_ASIN.UNITSSOLDSAMESKU30D | | Yes |
+| campaign_budget | AD_CAMPAIGN_DATA.CAMPAIGNBUDGET | | Yes |
+| campaign_budget_type | AD_CAMPAIGN_DATA.BUDGETTYPE | need translate to their way, ex: DAILY -> DAILY_BUDGET | Yes |
+| campaign_status | AD_CAMPAIGN_DATA.CAMPAIGNSTATUS | | Yes |
 | view_attributed_conversions_14d | dont have | | |
 | view_impressions | dont have | | |
 | view_attributed_detail_page_view_14d | dont have | | |
@@ -97,7 +97,7 @@ It should include data from **SB, SP, and SD**.
 | attributed_sales_new_to_brand_percentage_14d | dont have | | |
 | attributed_units_ordered_new_to_brand_percentage_14d | dont have | | |
 | campaign_rule_based_budget | dont have | | |
-| dpv14d | ATTRIBUTED_DETAIL_PAGE_VIEW_14D | not sure | |
+| dpv14d | dont have | not sure | |
 | units_sold_14d | dont have | | |
 | applicable_budget_rule_id | dont have | | |
 | applicable_budget_rule_name | dont have | | |
